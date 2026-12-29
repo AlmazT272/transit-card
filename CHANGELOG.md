@@ -1,0 +1,9 @@
+﻿- Revert "fix: FARE"
+- fix: FARE
+- config: FARE=120
+- config: FARE=100
+- fix: number ╤В╨╡╨║╤Б╨╡╤А╤Г
+- feat: pay
+- docs: README, .gitignore
+- feat: ╨║╨╛╨╜╤Д╨╕╨│╤Г╤А╨░╤Ж╨╕╤П
+- feat: Card ╨║╨╗╨░╤Б╤Л
