@@ -1,4 +1,6 @@
 class Card:
+    """Көлік картасы класы."""
+
     def __init__(self, number, balance=0, trips=0):
         if not str(number).strip():
             raise ValueError("number бос болмауы керек")
