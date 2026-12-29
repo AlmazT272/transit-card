@@ -1,5 +1,7 @@
 class Card:
     def __init__(self, number, balance=0, trips=0):
+        if not str(number).strip():
+            raise ValueError("number бос болмауы керек")
         self._number = number
         self._balance = balance
         self._trips = trips
